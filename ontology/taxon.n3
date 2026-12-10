@@ -1,0 +1,26 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+
+<https://ecopunk.org/entity/taxa/psaltoda-plaga> a bio:HexapodInsect ;
+    dct:title "Black Prince Cicada" ;
+    bio:binomial "Psaltoda plaga" ;
+    bio:vernacular "Black prince cicada" ;
+    bio:order "Hemiptera" ;
+    bio:family "Cicadidae" ;
+    bio:metamorphosis "hemimetabolous" ;
+    bio:bodyLengthM 0.04000 ;
+    bio:wingspanM 0.10000 ;
+    bio:adultMassKg 0.00300000 ;
+    bio:rangeNote "east-coast public range. Coarse public centroid only, not a residential coordinate." ;
+    bio:pivot "base_centered_ground_contact" ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/psaltoda-plaga#twin-family> .
+
+<https://ecopunk.org/entity/taxa/psaltoda-plaga#twin-family> a twin:TwinFamilyManifest ;
+    twin:stage <https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-egg> , <https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-larva-nymph> , <https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-pupa> , <https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-adult> ;
+    twin:note "Cicadas do not form a holometabolous pupa; stage 2 is the last nymph before the adult moult." .
+
+<https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-egg> a twin:LifeStage ; twin:stageName "Egg" ; twin:stageIndex 0 .
+<https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-larva-nymph> a twin:LifeStage ; twin:stageName "Larva-Nymph" ; twin:stageIndex 1 .
+<https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-pupa> a twin:LifeStage ; twin:stageName "Pupa" ; twin:stageIndex 2 .
+<https://ecopunk.org/entity/taxa/psaltoda-plaga#stage-adult> a twin:LifeStage ; twin:stageName "Adult" ; twin:stageIndex 3 .

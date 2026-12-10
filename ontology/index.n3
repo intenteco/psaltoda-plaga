@@ -1,0 +1,7 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://ecopunk.org/entity/taxa/psaltoda-plaga> a bio:HexapodInsect ;
+    rdfs:label "Black Prince Cicada" ;
+    bio:primaryGeometry "dist/psaltoda-plaga-pbr.10d" ;
+    bio:actuation "source/actuation.vibe" .

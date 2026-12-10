@@ -1,0 +1,14 @@
+{
+  "schema": "synth.project/v2",
+  "name": "psaltoda-plaga",
+  "domain": "biosphere",
+  "asset_kind": "fauna",
+  "asset_class": "hexapod",
+  "work_packet": "TW-16",
+  "entity_iri": "https://ecopunk.org/entity/taxa/psaltoda-plaga",
+  "entry_source": "source/psaltoda-plaga.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0",
+  "thin_film_nm": 0.0
+}
