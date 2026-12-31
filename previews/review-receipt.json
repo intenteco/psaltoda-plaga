@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 127104,
-    "path": "\\\\?\\C:\\github\\eco-intent\\psaltoda-plaga\\dist\\psaltoda-plaga.10d",
+    "path": "\\/?/<workspace>/eco-intent/psaltoda-plaga/dist/psaltoda-plaga.10d",
     "sha256": "1f6e4a3bcb854dd7a02e09577e28afb5decb138e8c736ffa0a67c3b4f9f1681f"
   },
   "textures": {
