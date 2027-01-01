@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 127104,
-    "path": "\\/?/<workspace>/eco-intent/psaltoda-plaga/dist/psaltoda-plaga.10d",
-    "sha256": "1f6e4a3bcb854dd7a02e09577e28afb5decb138e8c736ffa0a67c3b4f9f1681f"
+    "bytes": 140608,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\psaltoda-plaga\\subd\\export\\psaltoda-plaga-pbr.10d",
+    "sha256": "412042b71fd14d87322db99c8332155cd879e5f54365bd93ccb9b6cd841297a1"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 197576,
+      "bytes": 4844244,
       "camera_distance_applied": 0.14700132608413696,
       "camera_distance_requested": 0.14700132608413696,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "52bbf4e91fe413f9ffdde9d3535473852d84a01c5c9e83b2571108941ddba4a9",
+      "sha256": "e413c8cf1964f612a98f935eef72b2d836fbfd156e1250890aeafd60df42d844",
       "width": 2048
     },
     {
-      "bytes": 159939,
+      "bytes": 4812929,
       "camera_distance_applied": 0.14700132608413696,
       "camera_distance_requested": 0.14700132608413696,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "fb552f544c9999a2528b2ed7922ca5116fb0381411edce3a81fdcbc401efeb5e",
+      "sha256": "add94f9239ad2e19940a15c4afd9a5d74d1e120bdd13d51b2f883162f7e682ad",
       "width": 2048
     },
     {
-      "bytes": 173881,
+      "bytes": 4783485,
       "camera_distance_applied": 0.14700132608413696,
       "camera_distance_requested": 0.14700132608413696,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c91bcc081f32810ddf98b054b3ca605b9ac8160035a14640e694a0565ad705d1",
+      "sha256": "25341e559b52373a3bb6813fa68da130105a57d0727a6756d76df405bfa211ed",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-16",
-  "slug": "psaltoda-plaga",
-  "inspected_by_generator": false
+  ]
 }

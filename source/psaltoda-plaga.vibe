@@ -150,12 +150,8 @@ let cuticle = capability.invoke("qualia.biosphere.step_arthropod_gait_and_cuticl
 });
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1600, max_error: 0.004 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 520, max_error: 0.012 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/psaltoda-plaga#lod1", topology: true, spatial_index: true
-});
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/psaltoda-plaga#lod2", topology: true, spatial_index: true
-});
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh: lod1_mesh, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/psaltoda-plaga#lod1", topology: true, spatial_index: true});
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh: lod2_mesh, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/psaltoda-plaga#lod2", topology: true, spatial_index: true});
 let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/psaltoda-plaga#impostor-src", topology: true, spatial_index: false
 });
