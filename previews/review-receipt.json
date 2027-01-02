@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 0.14700132608413696,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 140608,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\psaltoda-plaga\\subd\\export\\psaltoda-plaga-pbr.10d",
-    "sha256": "412042b71fd14d87322db99c8332155cd879e5f54365bd93ccb9b6cd841297a1"
+    "bytes": 143744,
+    "path": "\\\\?\\C:\\github\\eco-intent\\psaltoda-plaga\\dist\\psaltoda-plaga-pbr.10d",
+    "sha256": "1900d9e0093dd24898b559858fc21d7ada1733ed8401341c8a230fa74577b85d"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/psaltoda-plaga-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\psaltoda-plaga\\dist\\psaltoda-plaga.hmc",
+    "hmc_sha256": "51f84e8c1959e0b8ed928f8403806935bd3b903b0f9cdbaf8524f01287e4d07c",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4844244,
+      "bytes": 701303,
       "camera_distance_applied": 0.14700132608413696,
       "camera_distance_requested": 0.14700132608413696,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "e413c8cf1964f612a98f935eef72b2d836fbfd156e1250890aeafd60df42d844",
-      "width": 2048
+      "height": 768,
+      "sha256": "37e4b31979750ea81bb2e0539ed6bd888b315b14232342308cbc2f0e6ac9c2f2",
+      "width": 768
     },
     {
-      "bytes": 4812929,
+      "bytes": 690191,
       "camera_distance_applied": 0.14700132608413696,
       "camera_distance_requested": 0.14700132608413696,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "add94f9239ad2e19940a15c4afd9a5d74d1e120bdd13d51b2f883162f7e682ad",
-      "width": 2048
+      "height": 768,
+      "sha256": "5b6edfdce177374ae4e6926453def7674df157bd66e22f4926922b03cd174306",
+      "width": 768
     },
     {
-      "bytes": 4783485,
+      "bytes": 684228,
       "camera_distance_applied": 0.14700132608413696,
       "camera_distance_requested": 0.14700132608413696,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "25341e559b52373a3bb6813fa68da130105a57d0727a6756d76df405bfa211ed",
-      "width": 2048
+      "height": 768,
+      "sha256": "856de874335f2680c39a8f71431ecbfe92119d67a50d01c027e5c48e3d751e0a",
+      "width": 768
     }
   ]
 }
