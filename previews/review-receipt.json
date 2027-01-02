@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 143744,
-    "path": "\\\\?\\C:\\github\\eco-intent\\psaltoda-plaga\\dist\\psaltoda-plaga-pbr.10d",
+    "path": "psaltoda-plaga/dist/psaltoda-plaga-pbr.10d",
     "sha256": "1900d9e0093dd24898b559858fc21d7ada1733ed8401341c8a230fa74577b85d"
   },
   "textures": {
     "asset_key": "outputs/psaltoda-plaga-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\psaltoda-plaga\\dist\\psaltoda-plaga.hmc",
+    "hmc_path": "psaltoda-plaga/dist/psaltoda-plaga.hmc",
     "hmc_sha256": "51f84e8c1959e0b8ed928f8403806935bd3b903b0f9cdbaf8524f01287e4d07c",
     "requested": 0,
     "resident": 0
